@@ -1,0 +1,42 @@
+.wrap { max-width: 520px; margin: 0 auto; padding: 0 1rem 4rem; min-height: 100vh; }
+
+.header { display: flex; align-items: center; gap: 1rem; padding: 0.9rem 0 1.2rem; }
+.backBtn { background: none; font-size: 0.88rem; font-weight: 600; color: var(--muted); transition: color 0.15s; }
+.backBtn:hover { color: var(--text); }
+.title { font-size: 1.1rem; font-weight: 800; color: var(--text); }
+
+.statsRow { display: grid; grid-template-columns: repeat(3,1fr); gap: 0.75rem; margin-bottom: 1.5rem; }
+.statCard { background: #fff; border-radius: 14px; padding: 1rem; text-align: center; box-shadow: 0 1px 6px rgba(0,0,0,0.05); }
+.statNum { font-size: 1.6rem; font-weight: 800; color: var(--text); }
+.statLabel { font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+.blue { color: var(--primary); }
+.green { color: var(--correct); }
+
+.list { display: flex; flex-direction: column; gap: 0.6rem; }
+.item {
+  background: #fff; border-radius: 12px; padding: 1rem 1.2rem;
+  display: flex; align-items: center; justify-content: space-between;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.04);
+  border: 1px solid var(--border);
+}
+.itemLeft { flex: 1; }
+.itemTopic { font-size: 0.9rem; font-weight: 700; color: var(--text); margin-bottom: 2px; }
+.itemDate { font-size: 0.78rem; color: var(--muted); }
+.itemRight { text-align: right; }
+.itemScore { font-size: 1.1rem; font-weight: 800; }
+.itemPct { font-size: 0.75rem; color: var(--muted); }
+.scoreGreen { color: var(--correct); }
+.scoreBlue { color: var(--primary); }
+.scoreRed { color: var(--wrong); }
+
+.empty { text-align: center; padding: 3rem 1rem; }
+.emptyIcon { font-size: 3rem; margin-bottom: 1rem; }
+.emptyTitle { font-size: 1.1rem; font-weight: 700; margin-bottom: 0.4rem; }
+.emptySub { font-size: 0.88rem; color: var(--muted); margin-bottom: 1.5rem; }
+.startBtn {
+  background: var(--primary); color: #fff;
+  padding: 12px 28px; border-radius: 10px;
+  font-size: 0.95rem; font-weight: 700;
+  transition: background 0.15s;
+}
+.startBtn:hover { background: var(--primary-dark); }

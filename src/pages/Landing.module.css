@@ -1,0 +1,141 @@
+.wrap {
+  min-height: 100vh;
+  background: #fff;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #e8eaf0;
+  position: sticky;
+  top: 0;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(8px);
+  z-index: 10;
+}
+
+.logo {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #4f46e5;
+  letter-spacing: -0.02em;
+}
+
+.navLinks {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.loginLink {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #8b92a5;
+  padding: 8px 12px;
+}
+
+.signupBtn {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #fff;
+  background: #4f46e5;
+  padding: 9px 18px;
+  border-radius: 10px;
+  transition: background 0.15s;
+}
+
+.signupBtn:hover { background: #4338ca; }
+
+.hero {
+  padding: 3.5rem 1.5rem 2rem;
+  max-width: 520px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.badge {
+  display: inline-block;
+  background: #eef2ff;
+  color: #4f46e5;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 5px 14px;
+  border-radius: 100px;
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  font-size: clamp(2.2rem, 8vw, 3.2rem);
+  font-weight: 800;
+  line-height: 1.1;
+  color: #1a1d2e;
+  margin-bottom: 1.2rem;
+  letter-spacing: -0.02em;
+}
+
+.title span {
+  color: #4f46e5;
+}
+
+.sub {
+  font-size: 1rem;
+  color: #8b92a5;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.ctaBtn {
+  display: inline-block;
+  background: #4f46e5;
+  color: #fff;
+  padding: 15px 32px;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: 700;
+  transition: background 0.15s, transform 0.1s;
+  margin-bottom: 0.75rem;
+}
+
+.ctaBtn:hover { background: #4338ca; }
+.ctaBtn:active { transform: scale(0.98); }
+
+.ctaNote {
+  font-size: 0.78rem;
+  color: #8b92a5;
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1rem;
+  max-width: 860px;
+  margin: 2rem auto 4rem;
+  padding: 0 1.5rem;
+}
+
+.featureCard {
+  background: #f7f8fc;
+  border: 1px solid #e8eaf0;
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+
+.featureIcon {
+  font-size: 1.8rem;
+  margin-bottom: 0.75rem;
+}
+
+.featureTitle {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a1d2e;
+  margin-bottom: 0.4rem;
+}
+
+.featureDesc {
+  font-size: 0.88rem;
+  color: #8b92a5;
+  line-height: 1.6;
+}

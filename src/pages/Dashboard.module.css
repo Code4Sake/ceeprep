@@ -1,0 +1,159 @@
+.wrap {
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--primary);
+}
+
+.headerRight {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.historyLink {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text);
+  padding: 7px 12px;
+  border-radius: 8px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  transition: border-color 0.15s;
+}
+.historyLink:hover { border-color: var(--primary); color: var(--primary); }
+
+.logoutBtn {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted);
+  background: none;
+  padding: 7px 10px;
+  border-radius: 8px;
+  transition: color 0.15s;
+}
+.logoutBtn:hover { color: var(--text); }
+
+.main {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 4rem;
+}
+
+.greeting {
+  margin-bottom: 2rem;
+}
+
+.greeting h1 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text);
+  margin-bottom: 0.3rem;
+}
+
+.greeting p {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.subjectSection {
+  margin-bottom: 2rem;
+}
+
+.subjectLabel {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  margin-bottom: 0.75rem;
+}
+
+.topicGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.topicCard {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 14px;
+  padding: 1rem 1.2rem;
+  cursor: pointer;
+  transition: border-color 0.15s, transform 0.1s;
+}
+
+.topicCard:hover {
+  border-color: var(--primary);
+  transform: translateX(3px);
+}
+
+.topicCard:active { transform: scale(0.98); }
+
+.topicCardDisabled {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: #fff;
+  border: 1.5px solid var(--border);
+  border-radius: 14px;
+  padding: 1rem 1.2rem;
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.topicEmoji {
+  font-size: 1.6rem;
+  flex-shrink: 0;
+}
+
+.topicInfo {
+  flex: 1;
+}
+
+.topicName {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 2px;
+}
+
+.topicMeta {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.arrow {
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+.soonBadge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  background: #f7f8fc;
+  color: var(--muted);
+  padding: 3px 8px;
+  border-radius: 100px;
+  border: 1px solid var(--border);
+}

@@ -1,0 +1,73 @@
+.wrap { max-width: 520px; margin: 0 auto; padding: 0 1rem 4rem; }
+
+.header { padding: 0.9rem 0; }
+.backBtn { background: none; font-size: 0.88rem; font-weight: 600; color: var(--muted); transition: color 0.15s; }
+.backBtn:hover { color: var(--text); }
+
+.scoreCard {
+  background: #fff; border-radius: 20px;
+  padding: 2rem 1.5rem; text-align: center;
+  box-shadow: var(--shadow); margin-bottom: 1.5rem;
+}
+.emoji { font-size: 2.5rem; margin-bottom: 0.5rem; }
+.scoreNum { font-size: 3rem; font-weight: 800; color: var(--text); line-height: 1; margin-bottom: 0.3rem; }
+.scoreNum span { font-size: 1.5rem; color: var(--muted); }
+.scoreMsg { font-size: 1.1rem; font-weight: 700; margin-bottom: 0.2rem; }
+.scoreSub { font-size: 0.82rem; color: var(--muted); margin-bottom: 1.5rem; }
+.statsRow { display: flex; align-items: center; justify-content: center; gap: 1.5rem; background: var(--bg); border-radius: 12px; padding: 1rem; }
+.stat { text-align: center; }
+.statNum { font-size: 1.4rem; font-weight: 800; }
+.statLabel { font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+.green { color: var(--correct); }
+.red { color: var(--wrong); }
+.gray { color: var(--muted); }
+.statLine { width: 1px; height: 36px; background: var(--border); }
+
+.reviewTitle { font-size: 1rem; font-weight: 700; margin-bottom: 0.75rem; }
+
+.reviewList { display: flex; flex-direction: column; gap: 0.75rem; margin-bottom: 1.5rem; }
+
+.itemCorrect, .itemWrong, .itemSkipped {
+  background: #fff; border-radius: 14px; padding: 1rem;
+  border-left: 4px solid; box-shadow: 0 1px 6px rgba(0,0,0,0.04);
+}
+.itemCorrect { border-color: var(--correct); }
+.itemWrong { border-color: var(--wrong); }
+.itemSkipped { border-color: var(--border); }
+
+.itemHeader { display: flex; align-items: center; justify-content: space-between; margin-bottom: 0.4rem; }
+.qNum { font-size: 0.72rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+
+.badgeCorrect, .badgeWrong, .badgeSkipped {
+  font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 100px;
+}
+.badgeCorrect { background: var(--correct-bg); color: var(--correct); }
+.badgeWrong { background: var(--wrong-bg); color: var(--wrong); }
+.badgeSkipped { background: var(--bg); color: var(--muted); }
+
+.qText { font-size: 0.88rem; font-weight: 600; color: var(--text); line-height: 1.5; margin-bottom: 0.7rem; }
+
+.opts { display: flex; flex-direction: column; gap: 3px; margin-bottom: 0.6rem; }
+.optCorrect, .optWrong, .optNeutral { font-size: 0.82rem; padding: 5px 8px; border-radius: 7px; }
+.optCorrect { background: var(--correct-bg); color: var(--correct); font-weight: 600; }
+.optWrong { background: var(--wrong-bg); color: var(--wrong); font-weight: 600; }
+.optNeutral { color: var(--muted); }
+
+.exp { font-size: 0.82rem; color: #374151; line-height: 1.55; background: var(--bg); border-radius: 8px; padding: 8px 10px; }
+.exp strong { color: var(--text); }
+
+.actions { display: flex; flex-direction: column; gap: 0.6rem; }
+
+.retryBtn {
+  width: 100%; background: var(--primary); color: #fff;
+  padding: 14px; border-radius: 12px; font-size: 0.95rem; font-weight: 700;
+  transition: background 0.15s;
+}
+.retryBtn:hover { background: var(--primary-dark); }
+
+.dashBtn {
+  width: 100%; background: #fff; color: var(--text);
+  padding: 14px; border-radius: 12px; font-size: 0.95rem; font-weight: 600;
+  border: 1.5px solid var(--border); transition: border-color 0.15s;
+}
+.dashBtn:hover { border-color: var(--primary); color: var(--primary); }
